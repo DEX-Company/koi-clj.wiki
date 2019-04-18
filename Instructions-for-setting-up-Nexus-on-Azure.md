@@ -12,3 +12,5 @@
 ## Steps:
 
 - Install [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-apt?view=azure-cli-latest)
+- Create an Azure [file share](https://docs.microsoft.com/en-us/azure/container-instances/container-instances-volume-azure-files)
+
