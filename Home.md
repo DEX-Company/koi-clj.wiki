@@ -1,5 +1,20 @@
 Welcome to the koi-clj wiki!
 
+## Running koi-clj locally
+
+This can be done in 2 ways:
+
+* Using Docker:
+
+` docker run --network="host" --env AGENT_URL='http://localhost:8090' -p 8191:8191 koi-clj`
+
+(Assuming Surfer is running locally on port 8090, this runs koi-clj at port 8191).
+
+* Using `lein`
+
+Run `lein ring server` , which will open a default port at 3000. 
+
+
 Examples of invoke:
 
 - Hashing
