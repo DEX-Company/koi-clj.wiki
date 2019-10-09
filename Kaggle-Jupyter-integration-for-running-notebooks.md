@@ -5,7 +5,11 @@ Kaggle offers docker image(s) that includes almost all data science packages inc
 The Kaggle CLI/API does not have a way to run a notebook, instead it has APIs to get results. What is required in Koi is to run a single notebook, with a few tweaks
 
 - The notebook should be run against the dockerized version of Jupyter (using Kaggle docker image)
-- The notebook expects to read inputs and write outputs back to certain folders. (Suggested names are `./input` and `./output` relative to current folder).
+- The notebook expects to read inputs and write outputs back to certain folders.
+  - Kaggle assumes that inputs are read from `../input` folder
+  - outputs are written to the same folder (e.g. `./output.csv`)
+  - See [example](https://www.kaggle.com/szamil/where-is-my-output-file)
+  - Some notebooks make the assumption that the root path is `/kaggle` and inputs are relative to that (e.g. `/kaggle/input`.
 - The notebook is "run" by invoking the `jupyter nbconvert` command, which runs the notebook to convert it into a different format. In our case, the format should be 'notebook'.
 - The code that calls the command should 
   - first get the input data and write it to the `input` folder
